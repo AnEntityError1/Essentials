@@ -24,11 +24,14 @@ EditorBuildSettings:
     path: Assets/MyScenesFolder/mainMenu.unity
     guid: 49d70fb49c560d84ea44117be4cd2d2e
   - enabled: 1
-    path: Assets/MyScenesFolder/Unit8.unity
+    path: Assets/MyScenesFolder/finalLevel.unity
     guid: e162022f18157ff40baeb11c2ea73e31
-  - enabled: 1
+  - enabled: 0
     path: Assets/MyScenesFolder/FinalScenePlayable.unity
     guid: 541a48d0c1cd0a1468a8dd0f917edef1
+  - enabled: 1
+    path: Assets/MyScenesFolder/youDied.unity
+    guid: 0c4303d70cff3114987ea8c5c325a240
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

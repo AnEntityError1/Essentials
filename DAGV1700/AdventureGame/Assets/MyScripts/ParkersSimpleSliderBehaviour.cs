@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
@@ -7,7 +8,11 @@ public class ParkersSimpleSliderBehaviour : MonoBehaviour
 {
     public ScriptableObject dataObj;
 
+    [Header("Death Scene Settings")]
+    public string deathSceneName;
+
     private Slider sliderObj;
+    private bool hasDied = false;
 
     private void Awake()
     {
@@ -38,12 +43,11 @@ public class ParkersSimpleSliderBehaviour : MonoBehaviour
 
         sliderObj.value = newValue;
 
-        if (newValue <= 0f)
+        if (newValue <= 0f && !hasDied)
         {
-            Debug.LogWarning("YOU DIED");
-            //SceneManager.LoadScene(
-            //    SceneManager.GetActiveScene().buildIndex
-            //);
+            hasDied = true;
+
+            SceneManager.LoadScene(deathSceneName);
         }
     }
 }
